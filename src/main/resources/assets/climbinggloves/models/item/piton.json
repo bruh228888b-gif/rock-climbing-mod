@@ -1,0 +1,17 @@
+{
+ "parent": "climbinggloves:block/piton",
+ "display": {
+  "gui": {
+   "rotation": [
+    30,
+    45,
+    0
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  }
+ }
+}

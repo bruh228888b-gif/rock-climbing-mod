@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "DD",
+  "DD"
+ ],
+ "key": {
+  "D": {
+   "item": "minecraft:dirt"
+  }
+ },
+ "result": {
+  "item": "climbinggloves:mud_hands",
+  "count": 1
+ }
+}

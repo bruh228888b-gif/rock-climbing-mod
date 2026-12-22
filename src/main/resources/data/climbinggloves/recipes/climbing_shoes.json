@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "L L",
+  "K K"
+ ],
+ "key": {
+  "L": {
+   "item": "minecraft:leather"
+  },
+  "K": {
+   "item": "minecraft:dried_kelp"
+  }
+ },
+ "result": {
+  "item": "climbinggloves:climbing_shoes",
+  "count": 1
+ }
+}

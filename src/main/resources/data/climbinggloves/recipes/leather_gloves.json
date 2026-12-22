@@ -1,0 +1,1 @@
+{"type": "minecraft:crafting_shaped", "pattern": ["MSM", "M M"], "key": {"M": {"item": "minecraft:leather"}, "S": {"item": "minecraft:string"}}, "result": {"item": "climbinggloves:leather_gloves"}}

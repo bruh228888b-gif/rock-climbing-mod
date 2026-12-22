@@ -1,0 +1,27 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "climbinggloves:block/piton"
+  },
+  "facing=east": {
+   "model": "climbinggloves:block/piton",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "climbinggloves:block/piton",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "climbinggloves:block/piton",
+   "y": 270
+  },
+  "facing=up": {
+   "model": "climbinggloves:block/piton",
+   "x": 270
+  },
+  "facing=down": {
+   "model": "climbinggloves:block/piton",
+   "x": 90
+  }
+ }
+}
